@@ -47,7 +47,7 @@ export default function Navbar({ cartCount, toggleCart, filterMenu }) {
           <div className="flex items-center space-x-3">
             <a href="tel:+244241645782" className="hidden xl:flex items-center space-x-2 text-zinc-300 hover:text-gold-400 font-semibold text-xs">
               <i className="fa-solid fa-phone text-gold-400"></i>
-              <span>+244 24 164 5782</span>
+              <span>+233 24 164 5782</span>
             </a>
 
             {/* Cart Toggle Button */}
