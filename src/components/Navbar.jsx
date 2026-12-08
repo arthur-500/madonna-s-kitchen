@@ -45,9 +45,9 @@ export default function Navbar({ cartCount, toggleCart, filterMenu }) {
 
           {/* Right Side: Phone & Cart */}
           <div className="flex items-center space-x-3">
-            <a href="tel:+244241645782" className="hidden xl:flex items-center space-x-2 text-zinc-300 hover:text-gold-400 font-semibold text-xs">
+            <a href="tel:+23320706481" className="hidden xl:flex items-center space-x-2 text-zinc-300 hover:text-gold-400 font-semibold text-xs">
               <i className="fa-solid fa-phone text-gold-400"></i>
-              <span>+233 24 164 5782</span>
+              <span>+233 207 06481</span>
             </a>
 
             {/* Cart Toggle Button */}
@@ -130,12 +130,12 @@ export default function Navbar({ cartCount, toggleCart, filterMenu }) {
         </div>
 
         <div className="pt-6 border-t border-zinc-800 flex flex-col space-y-4">
-          <a href="tel:+244241645782" className="bg-cardBg hover:bg-zinc-900 p-4 rounded-2xl border border-zinc-800 text-gold-400 font-bold text-sm flex items-center justify-between transition shadow-md">
+          <a href="tel:+23320706481" className="bg-cardBg hover:bg-zinc-900 p-4 rounded-2xl border border-zinc-800 text-gold-400 font-bold text-sm flex items-center justify-between transition shadow-md">
             <div className="flex items-center space-x-3">
               <div className="w-8 h-8 rounded-lg bg-gold-400/10 flex items-center justify-center">
                 <i className="fa-solid fa-phone text-xs"></i>
               </div>
-              <span>+244 24 164 5782</span>
+              <span>+233 20 706 481</span>
             </div>
             <i className="fa-solid fa-arrow-right text-xs"></i>
           </a>

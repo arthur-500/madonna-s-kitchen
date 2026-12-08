@@ -39,7 +39,7 @@ export default function Footer({ filterMenu }) {
             </li>
             <li className="flex items-center space-x-3">
               <i className="fa-solid fa-phone text-gold-400"></i>
-              <span>+244 24 164 5782</span>
+              <span>+233 2070 76481</span>
             </li>
             <li className="flex items-center space-x-3">
               <i className="fa-solid fa-envelope text-gold-400"></i>
